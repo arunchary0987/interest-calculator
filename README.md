@@ -26,3 +26,7 @@ Total Amount = 10,000 + 1,000
 ```
 
 The calculator returns both the simple interest and the total amount.
+
+## Web calculator
+
+Open `index.html` in a browser to use the calculator.
